@@ -1,4 +1,4 @@
-It seems that because of gazebo not measuring joint torques properly (more or less only the applied forces), we get nonlinear relationships and therefore wrong estimation. Interestingly, the estimation from robotran is much closer than iDynTree, for what reason? (might not mean much though, as it is unknown of what quality the gazebo errors are compared to real world problems).
+It seems that because of gazebo not measuring joint torques properly (more or less only the applied forces), we get nonlinear relationships and therefore a little wrong estimation.
 
 Target values: ![](https://i.imgsafe.org/ef46961.png)
 Measured values: ![](http://i.imgsafe.org/4c96c8a.png)
