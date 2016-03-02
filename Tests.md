@@ -1,3 +1,4 @@
+Taget values: ![](https://i.imgsafe.org/ef46961.png)
 Measured torques (from gazebo): ![Measured Torques from Gazebo](https://i.imgsafe.org/ba75770.png)
 Estimated torques (standard parameters from CAD, numeric regressor from iDynTree): ![](https://i.imgsafe.org/bfa21b7.png)
 Estimated torques (identified base parameters, iDynTree): ![](https://i.imgsafe.org/beeaaf4.png)
