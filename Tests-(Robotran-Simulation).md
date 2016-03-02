@@ -1,4 +1,4 @@
-The robotran simulation seems wrong or at least very different. The estimation is consistent though, so apparently the produced values have at least a linear relationship with the input data.
+The estimation is consistent but the simulation seems to produce a bit different values than iDynTree, why?
 
 Target values: ![](https://i.imgsafe.org/ef46961.png)
 Measured torques: ![](http://i.imgsafe.org/8e5317b.png)
