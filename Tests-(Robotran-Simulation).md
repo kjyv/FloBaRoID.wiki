@@ -1,4 +1,4 @@
-The estimation is consistent but the simulation seems to produce a bit different values than iDynTree. Also, estimating these torques (assuming they are right and linear), iDynTree can't estimate them properly why?
+The estimation is consistent but the simulation seems to produce a bit different values than iDynTree. Also, estimating these torques, iDynTree produces slight differences.
 
 Target values: ![](https://i.imgsafe.org/ef46961.png)
 Measured torques: ![](http://i.imgsafe.org/8e5317b.png)
