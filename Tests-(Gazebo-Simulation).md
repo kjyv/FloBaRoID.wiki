@@ -1,3 +1,5 @@
+It seems that because of gazebo not measuring joint torques properly (more or less only the applied forces), we get nonlinear relationships and therefore wrong estimation.
+
 Target values: ![](https://i.imgsafe.org/ef46961.png)
 Measured values: ![](https://i.imgsafe.org/f00710e.png)
 Measured torques (from gazebo): ![Measured Torques from Gazebo](https://i.imgsafe.org/ba75770.png)
