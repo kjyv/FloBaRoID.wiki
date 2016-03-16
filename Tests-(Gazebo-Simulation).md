@@ -5,4 +5,4 @@ Measured torques (from gazebo): ![Measured Torques from Gazebo](http://i.imgsafe
 Estimated torques (standard parameters from CAD, numeric regressor from iDynTree): ![](https://i.imgsafe.org/bfa21b7.png)
 Estimated torques (identified base parameters, iDynTree): ![](https://i.imgsafe.org/beeaaf4.png)
 Estimated torques (identified standard parameters. iDynTree): ![](https://i.imgsafe.org/c071025.png)
-Estimated torques (identified base parameters, symbolic regressor from Robotran): ![](http://i.imgsafe.org/4d02640.png)
+Estimated torques (identified base parameters, symbolic regressor from Robotran): ![](http://i.imgsafe.org/cf27cb6.png)
