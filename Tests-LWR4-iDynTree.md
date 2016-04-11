@@ -1,0 +1,5 @@
+Target values: ![](http://i.imgsafe.org/fff2d68.png)
+Measured values: ![](http://i.imgsafe.org/ff60bc2.png)
+Measured torques: ![](http://i.imgsafe.org/2f54df2.png)
+Estimation with CAD/Model parameters (urdf from kuka-lwr package): ![](http://i.imgsafe.org/8eabb5f.png)
+Estimation with estimated base parameters: ![](http://i.imgsafe.org/547f93f.png)
