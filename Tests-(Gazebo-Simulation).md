@@ -1,4 +1,4 @@
-It seems that because of gazebo not measuring joint torques properly (more or less only the applied forces), we get nonlinear relationships and therefore a little wrong estimation.
+Gazebo does not measure joint torques properly (more or less only the applied forces, see https://bitbucket.org/osrf/gazebo/issues/1321/proper-joint-torque-feedback), we get nonlinear relationships and therefore the estimation with the identified parameters is still quite off.
 
 Target values: ![](https://i.imgsafe.org/ef46961.png)
 Measured torques (from gazebo): ![Measured Torques from Gazebo](http://i.imgsafe.org/4c2ac24.png)
